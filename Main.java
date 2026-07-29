@@ -86,10 +86,10 @@ public class Main {
 
     public static void main(String[] args) throws Exception {
 
-        int T = 1;
+       // int T = 1;
 
         // Uncomment if multiple test cases
-        // T = fs.nextInt();
+        T = fs.nextInt();
 
         while (T-- > 0)
             solve();
